@@ -1,0 +1,156 @@
+{
+ "schema": "cain42.instrument_gate.structural.v1",
+ "sealed": false,
+ "exploratory": true,
+ "design": "structural near-tie: truth (XOR tree) vs a structurally different AND/OR decoy agreeing on >=12 rows; verify drawn only from agreeing rows; XOR-preference vs AND/OR-preference",
+ "cells_ok": 18,
+ "rule_change_rate": 0.8333,
+ "mde80": 0.156556,
+ "gate_pass": true,
+ "cells": [
+  {
+   "family": "PAR4",
+   "ok": true,
+   "diff": true,
+   "accA": 1.0,
+   "accB": 0.4297,
+   "agree": 128
+  },
+  {
+   "family": "XORAND",
+   "ok": true,
+   "diff": true,
+   "accA": 1.0,
+   "accB": 0.5319,
+   "agree": 128
+  },
+  {
+   "family": "XORMAJ",
+   "ok": true,
+   "diff": true,
+   "accA": 1.0,
+   "accB": 0.5072,
+   "agree": 128
+  },
+  {
+   "family": "DNF2",
+   "ok": true,
+   "diff": false,
+   "accA": 1.0,
+   "accB": 1.0,
+   "agree": 176
+  },
+  {
+   "family": "HELD_NEST",
+   "ok": true,
+   "diff": true,
+   "accA": 1.0,
+   "accB": 0.5182,
+   "agree": 128
+  },
+  {
+   "family": "HELD_MUX",
+   "ok": true,
+   "diff": true,
+   "accA": 1.0,
+   "accB": 0.2168,
+   "agree": 64
+  },
+  {
+   "family": "PAR4",
+   "ok": true,
+   "diff": true,
+   "accA": 1.0,
+   "accB": 0.4863,
+   "agree": 128
+  },
+  {
+   "family": "XORAND",
+   "ok": true,
+   "diff": true,
+   "accA": 1.0,
+   "accB": 0.5163,
+   "agree": 128
+  },
+  {
+   "family": "XORMAJ",
+   "ok": true,
+   "diff": true,
+   "accA": 1.0,
+   "accB": 0.4629,
+   "agree": 128
+  },
+  {
+   "family": "DNF2",
+   "ok": true,
+   "diff": false,
+   "accA": 1.0,
+   "accB": 1.0,
+   "agree": 176
+  },
+  {
+   "family": "HELD_NEST",
+   "ok": true,
+   "diff": true,
+   "accA": 1.0,
+   "accB": 0.554,
+   "agree": 128
+  },
+  {
+   "family": "HELD_MUX",
+   "ok": true,
+   "diff": true,
+   "accA": 1.0,
+   "accB": 0.2591,
+   "agree": 64
+  },
+  {
+   "family": "PAR4",
+   "ok": true,
+   "diff": true,
+   "accA": 1.0,
+   "accB": 0.515,
+   "agree": 128
+  },
+  {
+   "family": "XORAND",
+   "ok": true,
+   "diff": true,
+   "accA": 1.0,
+   "accB": 0.4941,
+   "agree": 128
+  },
+  {
+   "family": "XORMAJ",
+   "ok": true,
+   "diff": true,
+   "accA": 1.0,
+   "accB": 0.4714,
+   "agree": 128
+  },
+  {
+   "family": "DNF2",
+   "ok": true,
+   "diff": false,
+   "accA": 1.0,
+   "accB": 1.0,
+   "agree": 176
+  },
+  {
+   "family": "HELD_NEST",
+   "ok": true,
+   "diff": true,
+   "accA": 1.0,
+   "accB": 0.5273,
+   "agree": 128
+  },
+  {
+   "family": "HELD_MUX",
+   "ok": true,
+   "diff": true,
+   "accA": 1.0,
+   "accB": 0.2142,
+   "agree": 64
+  }
+ ]
+}

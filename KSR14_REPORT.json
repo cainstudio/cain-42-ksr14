@@ -1,0 +1,79 @@
+{
+ "schema": "cain42.ksr14.report.v1",
+ "study": "KSR-14",
+ "title": "Fixed-depth operator content: mined vs random",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "overall_verdict": "NOT_SUPPORTED",
+ "powered": true,
+ "salts": [
+  "c485bea73caa37694c1a5637ec01408a",
+  "9a0fc6d8245a81bcbdaf2b1c22aeb501",
+  "776bb4cd81d676dc7c40e6a534f1b3d8",
+  "46030333ec3597a8a6547e5b394978bb"
+ ],
+ "results": {
+  "INT": {
+   "BASE": 0.41875,
+   "MINED_SHALLOW": 0.5575,
+   "RANDOM_SHALLOW": 0.4775,
+   "HUMAN_SHALLOW": 0.535,
+   "COMPUTE": 0.41875
+  },
+  "BOOL": {
+   "BASE": 0.3375,
+   "MINED_SHALLOW": 0.53375,
+   "RANDOM_SHALLOW": 0.565,
+   "HUMAN_SHALLOW": 0.47,
+   "COMPUTE": 0.3375
+  }
+ },
+ "contrasts": {
+  "INT": {
+   "MINED_vs_BASE": 0.13875,
+   "MINED_vs_RANDOM_SHALLOW": 0.08,
+   "MINED_vs_HUMAN_SHALLOW": 0.0225,
+   "MINED_vs_COMPUTE": 0.13875
+  },
+  "BOOL": {
+   "MINED_vs_BASE": 0.19625,
+   "MINED_vs_RANDOM_SHALLOW": -0.03125,
+   "MINED_vs_HUMAN_SHALLOW": 0.06375,
+   "MINED_vs_COMPUTE": 0.19625
+  }
+ },
+ "mde": {
+  "INT": 0.042809,
+  "BOOL": 0.043286
+ },
+ "hypotheses": {
+  "H1_RANDOM_SHALLOW": false,
+  "H2_BASE": true,
+  "H3_HUMAN_SHALLOW": false,
+  "H4_COMPUTE": true
+ },
+ "holm": {
+  "H1": 0.08639,
+  "H2": 0.0,
+  "H3": 0.08639,
+  "H4": 0.0
+ },
+ "finding": "At fixed 2-step depth, mined content beats the baseline and 2x compute in both domains (+0.139/+0.196), beats random content on INT (+0.080) but loses on BOOL (-0.031), and beats the human library on BOOL (+0.064) but not INT (+0.023). The content effect is domain-specific, not a stable general gain. Verdict NOT_SUPPORTED.",
+ "gates": {
+  "H_fixed_depth": "PARTIAL",
+  "F_vs_random": "PARTIAL (INT only)",
+  "G_vs_human": "PARTIAL (BOOL only)",
+  "E_vs_baseline": "SUPPORTED",
+  "R_external": "BLOCKED"
+ },
+ "cost": {
+  "model_calls": 0,
+  "api_usd": 0.0
+ },
+ "limits": [
+  "constructed DSL",
+  "4 salts",
+  "mined from development solve paths",
+  "no external reviewer"
+ ],
+ "next_bottleneck": "Content effects do not replicate across domains at fixed depth. KSR-15 must test cross-salt stability of the INT content effect and whether a conditional/selection operator (not a flat primitive) transfers; otherwise the operator-content line is closed as domain-specific."
+}

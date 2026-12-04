@@ -1,0 +1,155 @@
+{
+ "schema": "cain42.instrument_gate.neartie.v1",
+ "sealed": false,
+ "exploratory": true,
+ "design": "designed near-tie: decoy = truth with one feature relabelled; dev/verify drawn only from rows where truth and decoy AGREE (verify non-separating); sealed is the full held-out split",
+ "rule_change_rate": 0.3889,
+ "mde80": 0.011507,
+ "gate_pass": false,
+ "cells": [
+  {
+   "salt": "ksr11t-epsilon-2026-12-01",
+   "family": "PAR4",
+   "same": true,
+   "acc_A": 0.5026,
+   "acc_B": 0.5026,
+   "agree_rows": 128
+  },
+  {
+   "salt": "ksr11t-epsilon-2026-12-01",
+   "family": "XORAND",
+   "same": true,
+   "acc_A": 0.6419,
+   "acc_B": 0.6419,
+   "agree_rows": 160
+  },
+  {
+   "salt": "ksr11t-epsilon-2026-12-01",
+   "family": "XORMAJ",
+   "same": true,
+   "acc_A": 0.5911,
+   "acc_B": 0.5911,
+   "agree_rows": 128
+  },
+  {
+   "salt": "ksr11t-epsilon-2026-12-01",
+   "family": "DNF2",
+   "same": true,
+   "acc_A": 1.0,
+   "acc_B": 1.0,
+   "agree_rows": 176
+  },
+  {
+   "salt": "ksr11t-epsilon-2026-12-01",
+   "family": "HELD_NEST",
+   "same": true,
+   "acc_A": 0.7467,
+   "acc_B": 0.7467,
+   "agree_rows": 128
+  },
+  {
+   "salt": "ksr11t-epsilon-2026-12-01",
+   "family": "HELD_MUX",
+   "same": true,
+   "acc_A": 0.584,
+   "acc_B": 0.584,
+   "agree_rows": 144
+  },
+  {
+   "salt": "ksr11t-zeta-2026-12-01",
+   "family": "PAR4",
+   "same": true,
+   "acc_A": 0.5098,
+   "acc_B": 0.5098,
+   "agree_rows": 128
+  },
+  {
+   "salt": "ksr11t-zeta-2026-12-01",
+   "family": "XORAND",
+   "same": false,
+   "acc_A": 0.7272,
+   "acc_B": 0.7396,
+   "agree_rows": 160
+  },
+  {
+   "salt": "ksr11t-zeta-2026-12-01",
+   "family": "XORMAJ",
+   "same": false,
+   "acc_A": 0.4974,
+   "acc_B": 0.444,
+   "agree_rows": 128
+  },
+  {
+   "salt": "ksr11t-zeta-2026-12-01",
+   "family": "DNF2",
+   "same": true,
+   "acc_A": 1.0,
+   "acc_B": 1.0,
+   "agree_rows": 176
+  },
+  {
+   "salt": "ksr11t-zeta-2026-12-01",
+   "family": "HELD_NEST",
+   "same": false,
+   "acc_A": 0.6921,
+   "acc_B": 0.8698,
+   "agree_rows": 128
+  },
+  {
+   "salt": "ksr11t-zeta-2026-12-01",
+   "family": "HELD_MUX",
+   "same": false,
+   "acc_A": 0.61,
+   "acc_B": 0.6751,
+   "agree_rows": 144
+  },
+  {
+   "salt": "ksr11t-eta-2026-12-01",
+   "family": "PAR4",
+   "same": true,
+   "acc_A": 0.4635,
+   "acc_B": 0.4635,
+   "agree_rows": 128
+  },
+  {
+   "salt": "ksr11t-eta-2026-12-01",
+   "family": "XORAND",
+   "same": false,
+   "acc_A": 0.7611,
+   "acc_B": 0.7513,
+   "agree_rows": 160
+  },
+  {
+   "salt": "ksr11t-eta-2026-12-01",
+   "family": "XORMAJ",
+   "same": true,
+   "acc_A": 0.4798,
+   "acc_B": 0.4798,
+   "agree_rows": 128
+  },
+  {
+   "salt": "ksr11t-eta-2026-12-01",
+   "family": "DNF2",
+   "same": true,
+   "acc_A": 1.0,
+   "acc_B": 1.0,
+   "agree_rows": 176
+  },
+  {
+   "salt": "ksr11t-eta-2026-12-01",
+   "family": "HELD_NEST",
+   "same": false,
+   "acc_A": 0.7292,
+   "acc_B": 0.679,
+   "agree_rows": 128
+  },
+  {
+   "salt": "ksr11t-eta-2026-12-01",
+   "family": "HELD_MUX",
+   "same": false,
+   "acc_A": 0.5273,
+   "acc_B": 0.7858,
+   "agree_rows": 144
+  }
+ ]
+}

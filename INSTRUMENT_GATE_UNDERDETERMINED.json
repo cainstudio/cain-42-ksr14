@@ -1,0 +1,152 @@
+{
+ "schema": "cain42.instrument_gate.underdetermined.v1",
+ "sealed": false,
+ "exploratory": true,
+ "design": "dev sample truncated to 8 rows so several rules fit; verify gates admission; sealed endpoint untouched",
+ "rule_change_rate": 0.3333,
+ "mde80": 0.010554,
+ "paired_sd": 0.078288,
+ "gate_pass": false,
+ "H1_diag_minus_human": {
+  "mean": 0.161712,
+  "ci": [
+   0.13937,
+   0.184053
+  ]
+ },
+ "H5_transfer": {
+  "mean": 0.034505,
+  "ci": [
+   -0.006007,
+   0.075017
+  ]
+ },
+ "cells": [
+  {
+   "salt": "ksr11t-epsilon-2026-12-01",
+   "family": "PAR4",
+   "same": true,
+   "acc_A": 1.0,
+   "acc_B": 1.0
+  },
+  {
+   "salt": "ksr11t-epsilon-2026-12-01",
+   "family": "XORAND",
+   "same": true,
+   "acc_A": 0.5892,
+   "acc_B": 0.5892
+  },
+  {
+   "salt": "ksr11t-epsilon-2026-12-01",
+   "family": "XORMAJ",
+   "same": false,
+   "acc_A": 0.6471,
+   "acc_B": 0.7799
+  },
+  {
+   "salt": "ksr11t-epsilon-2026-12-01",
+   "family": "DNF2",
+   "same": true,
+   "acc_A": 1.0,
+   "acc_B": 1.0
+  },
+  {
+   "salt": "ksr11t-epsilon-2026-12-01",
+   "family": "HELD_NEST",
+   "same": true,
+   "acc_A": 0.8939,
+   "acc_B": 0.8939
+  },
+  {
+   "salt": "ksr11t-epsilon-2026-12-01",
+   "family": "HELD_MUX",
+   "same": false,
+   "acc_A": 0.6895,
+   "acc_B": 0.5449
+  },
+  {
+   "salt": "ksr11t-zeta-2026-12-01",
+   "family": "PAR4",
+   "same": true,
+   "acc_A": 1.0,
+   "acc_B": 1.0
+  },
+  {
+   "salt": "ksr11t-zeta-2026-12-01",
+   "family": "XORAND",
+   "same": false,
+   "acc_A": 0.7305,
+   "acc_B": 0.7129
+  },
+  {
+   "salt": "ksr11t-zeta-2026-12-01",
+   "family": "XORMAJ",
+   "same": true,
+   "acc_A": 0.5905,
+   "acc_B": 0.5905
+  },
+  {
+   "salt": "ksr11t-zeta-2026-12-01",
+   "family": "DNF2",
+   "same": true,
+   "acc_A": 1.0,
+   "acc_B": 1.0
+  },
+  {
+   "salt": "ksr11t-zeta-2026-12-01",
+   "family": "HELD_NEST",
+   "same": true,
+   "acc_A": 0.8698,
+   "acc_B": 0.8698
+  },
+  {
+   "salt": "ksr11t-zeta-2026-12-01",
+   "family": "HELD_MUX",
+   "same": false,
+   "acc_A": 0.5612,
+   "acc_B": 0.681
+  },
+  {
+   "salt": "ksr11t-eta-2026-12-01",
+   "family": "PAR4",
+   "same": true,
+   "acc_A": 1.0,
+   "acc_B": 1.0
+  },
+  {
+   "salt": "ksr11t-eta-2026-12-01",
+   "family": "XORAND",
+   "same": false,
+   "acc_A": 0.7572,
+   "acc_B": 0.5781
+  },
+  {
+   "salt": "ksr11t-eta-2026-12-01",
+   "family": "XORMAJ",
+   "same": true,
+   "acc_A": 0.7103,
+   "acc_B": 0.7103
+  },
+  {
+   "salt": "ksr11t-eta-2026-12-01",
+   "family": "DNF2",
+   "same": true,
+   "acc_A": 1.0,
+   "acc_B": 1.0
+  },
+  {
+   "salt": "ksr11t-eta-2026-12-01",
+   "family": "HELD_NEST",
+   "same": false,
+   "acc_A": 0.4577,
+   "acc_B": 0.4102
+  },
+  {
+   "salt": "ksr11t-eta-2026-12-01",
+   "family": "HELD_MUX",
+   "same": true,
+   "acc_A": 0.6686,
+   "acc_B": 0.6686
+  }
+ ]
+}

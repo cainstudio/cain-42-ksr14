@@ -1,0 +1,136 @@
+{
+ "schema": "cain42.instrument_gate.tiebreak.v1",
+ "sealed": false,
+ "exploratory": true,
+ "design": "survivors = candidates scoring perfectly on a verify split drawn from rows where truth and a one-feature decoy agree; policy A maximises XOR-nodes, policy B maximises AND/OR-nodes",
+ "rule_change_rate": 0.0,
+ "gate_pass": false,
+ "cells": [
+  {
+   "family": "PAR4",
+   "survivors": 2,
+   "diff": false,
+   "accA": 1.0,
+   "accB": 1.0
+  },
+  {
+   "family": "XORAND",
+   "survivors": 2,
+   "diff": false,
+   "accA": 1.0,
+   "accB": 1.0
+  },
+  {
+   "family": "XORMAJ",
+   "survivors": 2,
+   "diff": false,
+   "accA": 1.0,
+   "accB": 1.0
+  },
+  {
+   "family": "DNF2",
+   "survivors": 2,
+   "diff": false,
+   "accA": 1.0,
+   "accB": 1.0
+  },
+  {
+   "family": "HELD_NEST",
+   "survivors": 2,
+   "diff": false,
+   "accA": 1.0,
+   "accB": 1.0
+  },
+  {
+   "family": "HELD_MUX",
+   "survivors": 2,
+   "diff": false,
+   "accA": 1.0,
+   "accB": 1.0
+  },
+  {
+   "family": "PAR4",
+   "survivors": 2,
+   "diff": false,
+   "accA": 1.0,
+   "accB": 1.0
+  },
+  {
+   "family": "XORAND",
+   "survivors": 2,
+   "diff": false,
+   "accA": 1.0,
+   "accB": 1.0
+  },
+  {
+   "family": "XORMAJ",
+   "survivors": 2,
+   "diff": false,
+   "accA": 1.0,
+   "accB": 1.0
+  },
+  {
+   "family": "DNF2",
+   "survivors": 3,
+   "diff": false,
+   "accA": 1.0,
+   "accB": 1.0
+  },
+  {
+   "family": "HELD_NEST",
+   "survivors": 2,
+   "diff": false,
+   "accA": 1.0,
+   "accB": 1.0
+  },
+  {
+   "family": "HELD_MUX",
+   "survivors": 2,
+   "diff": false,
+   "accA": 1.0,
+   "accB": 1.0
+  },
+  {
+   "family": "PAR4",
+   "survivors": 2,
+   "diff": false,
+   "accA": 1.0,
+   "accB": 1.0
+  },
+  {
+   "family": "XORAND",
+   "survivors": 2,
+   "diff": false,
+   "accA": 1.0,
+   "accB": 1.0
+  },
+  {
+   "family": "XORMAJ",
+   "survivors": 2,
+   "diff": false,
+   "accA": 1.0,
+   "accB": 1.0
+  },
+  {
+   "family": "DNF2",
+   "survivors": 3,
+   "diff": false,
+   "accA": 1.0,
+   "accB": 1.0
+  },
+  {
+   "family": "HELD_NEST",
+   "survivors": 2,
+   "diff": false,
+   "accA": 1.0,
+   "accB": 1.0
+  },
+  {
+   "family": "HELD_MUX",
+   "survivors": 3,
+   "diff": false,
+   "accA": 1.0,
+   "accB": 1.0
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "schema": "cain42.instrument_gate.v1",
+ "sealed": false,
+ "exploratory": true,
+ "gate_definition": "fraction of (salt,family) cells where two different priority programs select a DIFFERENT final rule; pass >= 0.50 with MDE80 non-degenerate",
+ "priority_program_A": "replace-heavy (replace 4.0, cross 0.2, grow 0.5)",
+ "priority_program_B": "cross-heavy (cross 4.0, replace 0.2, shrink 0.5)",
+ "cells": [
+  {
+   "salt": "ksr11t-epsilon-2026-12-01",
+   "family": "PAR4",
+   "same_rule": true,
+   "acc_A": 1.0,
+   "acc_B": 1.0
+  },
+  {
+   "salt": "ksr11t-epsilon-2026-12-01",
+   "family": "XORAND",
+   "same_rule": true,
+   "acc_A": 1.0,
+   "acc_B": 1.0
+  },
+  {
+   "salt": "ksr11t-epsilon-2026-12-01",
+   "family": "XORMAJ",
+   "same_rule": true,
+   "acc_A": 0.7005,
+   "acc_B": 0.7005
+  },
+  {
+   "salt": "ksr11t-epsilon-2026-12-01",
+   "family": "DNF2",
+   "same_rule": true,
+   "acc_A": 1.0,
+   "acc_B": 1.0
+  },
+  {
+   "salt": "ksr11t-epsilon-2026-12-01",
+   "family": "HELD_NEST",
+   "same_rule": true,
+   "acc_A": 0.8939,
+   "acc_B": 0.8939
+  },
+  {
+   "salt": "ksr11t-epsilon-2026-12-01",
+   "family": "HELD_MUX",
+   "same_rule": true,
+   "acc_A": 0.7122,
+   "acc_B": 0.7122
+  },
+  {
+   "salt": "ksr11t-zeta-2026-12-01",
+   "family": "PAR4",
+   "same_rule": true,
+   "acc_A": 1.0,
+   "acc_B": 1.0
+  },
+  {
+   "salt": "ksr11t-zeta-2026-12-01",
+   "family": "XORAND",
+   "same_rule": true,
+   "acc_A": 1.0,
+   "acc_B": 1.0
+  },
+  {
+   "salt": "ksr11t-zeta-2026-12-01",
+   "family": "XORMAJ",
+   "same_rule": true,
+   "acc_A": 0.6803,
+   "acc_B": 0.6803
+  },
+  {
+   "salt": "ksr11t-zeta-2026-12-01",
+   "family": "DNF2",
+   "same_rule": true,
+   "acc_A": 1.0,
+   "acc_B": 1.0
+  },
+  {
+   "salt": "ksr11t-zeta-2026-12-01",
+   "family": "HELD_NEST",
+   "same_rule": true,
+   "acc_A": 0.8698,
+   "acc_B": 0.8698
+  },
+  {
+   "salt": "ksr11t-zeta-2026-12-01",
+   "family": "HELD_MUX",
+   "same_rule": false,
+   "acc_A": 0.7409,
+   "acc_B": 0.8594
+  },
+  {
+   "salt": "ksr11t-eta-2026-12-01",
+   "family": "PAR4",
+   "same_rule": true,
+   "acc_A": 1.0,
+   "acc_B": 1.0
+  },
+  {
+   "salt": "ksr11t-eta-2026-12-01",
+   "family": "XORAND",
+   "same_rule": true,
+   "acc_A": 1.0,
+   "acc_B": 1.0
+  },
+  {
+   "salt": "ksr11t-eta-2026-12-01",
+   "family": "XORMAJ",
+   "same_rule": false,
+   "acc_A": 0.6855,
+   "acc_B": 0.7142
+  },
+  {
+   "salt": "ksr11t-eta-2026-12-01",
+   "family": "DNF2",
+   "same_rule": true,
+   "acc_A": 1.0,
+   "acc_B": 1.0
+  },
+  {
+   "salt": "ksr11t-eta-2026-12-01",
+   "family": "HELD_NEST",
+   "same_rule": true,
+   "acc_A": 0.8737,
+   "acc_B": 0.8737
+  },
+  {
+   "salt": "ksr11t-eta-2026-12-01",
+   "family": "HELD_MUX",
+   "same_rule": false,
+   "acc_A": 0.6198,
+   "acc_B": 0.6484
+  }
+ ],
+ "n_cells": 18,
+ "rule_change_rate": 0.1667,
+ "mde80_sealed_accuracy": 0.005111,
+ "paired_sd": 0.037911,
+ "mean_acc_diff": -0.009766,
+ "gate_pass": false
+}
